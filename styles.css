@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(to bottom, #f0fdf4, #d1fae5);
+  color: #064e3b;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(236, 253, 245, 0.8);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #a7f3d0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  border-top: 1px solid #a7f3d0;
+  background-color: #ecfdf5;
+  color: #065f46;
+}
